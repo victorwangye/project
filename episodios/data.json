@@ -528,6 +528,19 @@
         "spotify": "https://open.spotify.com/episode/5L907MRluwuTMqu9j4cg88",
         "apple": "https://podcasts.apple.com/es/podcast/desde-1997-en-el-tatami-de-gracie-a-crazy-team/id1817544014?i=1000801270225"
       }
-    }
+    },
+    {
+  "numero": 35,
+  "titulo": "La verdad sobre el TDAH: Mitos, sobrediagnóstico y medicación - Jaume Guinot, Psicólogo General | Mentes404 #35",
+  "descripcion": "¿Es realmente TDAH o estamos viviendo una ola de sobrediagnósticos impulsada por redes sociales? En este episodio de Mentes404 nos acompaña Jaume Guinot, psicólogo general sanitario, para desmentir los mayores mitos sobre el Trastorno por Déficit de Atención e Hiperactividad, los riesgos de los autodiagnósticos de internet y la realidad sobre la medicación y el tratamiento. Una conversación clara y sin filtros sobre salud mental infantil y adulta, criterios clínicos reales y qué hacer cuando surgen dudas.",
+  "imagen": "../imagenes/epimg/ep35.webp",
+  "categorias": ["think"],
+  "destacado": false,
+  "links": {
+    "youtube": "https://www.youtube.com/watch?v=L_Y1kv5mimc",
+    "spotify": "https://open.spotify.com/episode/2W6HVgHrIzUWG08BxdfH6V",
+    "apple": "https://podcasts.apple.com/fr/podcast/la-verdad-sobre-el-tdah-mitos-sobrediagn%C3%B3stico-y/id1817544014?i=1000799794492"
+  }
+}
   ]
 }
