@@ -168,26 +168,24 @@ for k, (nom, h, intro, desc) in TEMAS.items():
         {'@type': 'CollectionPage', 'name': h, 'description': desc, 'url': f'{WEB}/temas/{k}/', 'isPartOf': SHOW}, ld_migas(ms + [(nom, f'/temas/{k}/')])], img(suyos[0]), 'Episodios')
 
 # --- Colaboraciones
-MAIL = 'mailto:hola@mentes404.studio?subject=Colaboraci%C3%B3n%20con%20Mentes404'
+MAIL = 'mailto:hola@mentes404.studio?subject=Participar%20en%20Mentes404'
+REDES = [('YouTube', 'youtube', 'https://www.youtube.com/@mentes404'), ('Instagram', 'instagram', 'https://www.instagram.com/mentes404.studio/'), ('LinkedIn', 'linkedin', 'https://www.linkedin.com/company/mentes404/'), ('Spotify', 'spotify', 'https://open.spotify.com/show/6TCSSXnzYQJ874t88lXigb')]
 c = migas([('Inicio', '/')], 'Colaboraciones') + f'''<h1>Colabora con Mentes404</h1>
-<p class="entradilla">Si tu marca, proyecto o institución ayuda a la gente a entender mejor el mundo, hablemos.</p>
+<p class="entradilla">Mentes404 crece con la gente que lo escucha. Puedes participar en el podcast, proponer ideas o ayudar a que llegue a más personas.</p>
 <div class="escuchar"><a class="boton lleno" href="{MAIL}">Escríbenos</a></div>
-<h2>Qué es Mentes404</h2>
-<p>Un podcast en español de conversaciones largas con expertos, publicado en YouTube, Spotify y Apple Podcasts. Llevamos {max(e["numero"] for e in todos)} episodios repartidos en cuatro territorios:</p>
+<h2>Participa en el podcast</h2>
+<p>¿Sabes mucho de tu campo y tienes ganas de contarlo? Cuéntanos quién eres, a qué te dedicas y de qué te gustaría hablar.</p>
+<h2>Propón invitados y temas</h2>
+<p>Dinos a quién te gustaría escuchar, qué tema deberíamos tratar o qué pregunta le harías a un próximo invitado. Encaja todo lo que entre en nuestros cuatro territorios:</p>
 {chips(TEMAS)}
-<h2>A quién llega</h2>
-<p>A personas con curiosidad por la tecnología, la ciencia, la psicología y el emprendimiento, que buscan conversaciones con fondo.</p>
-<h2>Formas de colaborar</h2>
-<ul>
-<li><strong>Patrocinar episodios.</strong> Una mención integrada en conversaciones afines a tu proyecto.</li>
-<li><strong>Proponer un invitado.</strong> Alguien que sepa mucho de su campo y tenga ganas de contarlo.</li>
-<li><strong>Crear formación o contenido juntos.</strong> Si tienes una idea que encaje con alguno de los territorios.</li>
-</ul>
-<h2>Lo que cuidamos</h2>
-<p>El criterio editorial es nuestro, y todo contenido patrocinado se identifica como tal.</p>
+<h2>Comparte nuestros Shorts</h2>
+<p>Puedes subir Shorts y clips de Mentes404 a tus redes sin pedir permiso. Solo te pedimos que añadas el hashtag <strong>#mentes404</strong>.</p>
+<h2>Síguenos y únete a la conversación</h2>
+<p>Sigue a Mentes404, dale a me gusta a lo que te aporte y cuéntanos qué piensas en los comentarios. También si no estás de acuerdo.</p>
+<div class="escuchar">{"".join(f'<a class="boton" href="{u}" target="_blank" rel="noopener"><i class="bi bi-{i}"></i> {n}</a>' for n, i, u in REDES)}</div>
 <h2>¿Hablamos?</h2>
-<p>Cuéntanos quién eres y qué tienes en mente en <a href="{MAIL}">hola@mentes404.studio</a>.</p>'''
-pagina('/colaboraciones/', 'Colabora con Mentes404: patrocinios y propuestas', 'Patrocina episodios, propón invitados o crea contenido con Mentes404, el podcast en español sobre mente, tecnología, ciencia y emprendimiento.', c, [ld_migas([('Inicio', '/'), ('Colaboraciones', '/colaboraciones/')])], activo='Contacto', ancho='pg-narrow')
+<p>Escríbenos a <a href="{MAIL}">hola@mentes404.studio</a>.</p>'''
+pagina('/colaboraciones/', 'Colabora con Mentes404: participa, propón y comparte', 'Participa en Mentes404, propón invitados y temas, comparte nuestros Shorts con #mentes404 y únete a la conversación en redes.', c, [ld_migas([('Inicio', '/'), ('Colaboraciones', '/colaboraciones/')])], activo='Contacto', ancho='pg-narrow')
 
 # --- Artículos: metadatos y enlaces (entre marcas, se regeneran)
 def marca(t, nombre, contenido, antes):
