@@ -344,12 +344,8 @@
   {
   "id": "20",
   "nombre": "Gabriel Neuman",
-<<<<<<< HEAD
   "slug": "gabriel-neuman",
-  "titulo": "Fundador de GNB Labs y Chief Automation Officer externo.",
-=======
   "titulo": "Fundador de Neuman Solutions y Chief Automation Officer externo.",
->>>>>>> origin/HEAD
   "imagen": "../imagenes/neuman.jpg",
   "episodio_titulo": "Sistemas de IA para Escalar Negocios: El Paso de Operador a Orquestador | Gabriel Neuman, Consultor",
   "episodio_numero": "Episodio 25",
