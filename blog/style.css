@@ -17,7 +17,7 @@
 
 .blog-article .meta {
     font-size: .85rem;
-    color: #6c757d;
+    color: #9aa7b4;
     margin-bottom: 1.5rem;
 }
 
@@ -43,7 +43,7 @@
     border-left: 3px solid #ccc;
     padding-left: 1rem;
     margin: 1.5rem 0;
-    color: #555;
+    color: #c3ccd5;
     font-style: italic;
 }
 
@@ -64,7 +64,7 @@
 }
 
 .breadcrumb-item.active {
-    color: #6c757d; /* Color gris para el texto de la página actual */
+    color: #9aa7b4; /* Color gris para el texto de la página actual */
 }
 
 /* Separador (el / entre links) */

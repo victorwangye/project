@@ -82,6 +82,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                             <hr class="border-secondary opacity-50">
                             <div class="bio-container mb-4">${bioTexto.replace(/\n/g, '<br>')}</div>
                             <div class="d-flex flex-wrap gap-3">${socialLinksHTML}</div>
+                            ${guest.slug ? `<p class="mt-4 mb-0"><a href="/invitados/${guest.slug}/" style="color:#3fb0e6">Ver ficha completa y sus episodios</a></p>` : ""}
                         </div>
                         <div class="modal-footer border-0">
                             <a href="${guest.episodio_link}" target="_blank" class="btn btn-primary w-100 ${(!guest.episodio_link || guest.episodio_link === "#") ? "disabled" : ""}" style="background-color: #2093cc; border: none; border-radius: 50px;">

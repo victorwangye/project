@@ -133,7 +133,17 @@ document.addEventListener("DOMContentLoaded", async () => {
                 pilar.className   = `card-pilar ${cat}`;
             }
 
-            cardNode.querySelector(".card-title-new").textContent = ep.titulo.split(" | ")[0];
+            const tituloCard = cardNode.querySelector(".card-title-new");
+            tituloCard.textContent = ep.titulo.split(" | ")[0];
+            if (ep.slug) {
+                const enlace = document.createElement("a");
+                enlace.href = `/episodios/${ep.slug}/`;
+                enlace.className = "text-reset text-decoration-none stretched-link";
+                enlace.textContent = tituloCard.textContent;
+                tituloCard.replaceChildren(enlace);
+                cardNode.classList.add("position-relative");
+                cardNode.querySelector(".btn-listen").style.cssText = "position:relative;z-index:2";
+            }
 
             const desc = ep.descripcion.length > 150
                 ? ep.descripcion.slice(0, 150).trim() + "…"

@@ -2,6 +2,7 @@
   {
     "id": "1a",
     "nombre": "Nahuai Badiola",
+    "slug": "nahuai-badiola",
     "titulo": "Desarrollador de wordpress y emprendedor.",
     "imagen": "../imagenes/IMG_1017.webp",
     "episodio_titulo": "Transición profesional, emprendimiento y tecnología",
@@ -20,6 +21,7 @@
   {
     "id": "2a",
     "nombre": "Hugo Ramallo García",
+    "slug": "hugo-ramallo-garcia",
     "titulo": "CEO de GlobalCobots y divulgador de IA.",
     "imagen": "../imagenes/img0101.webp",
     "episodio_titulo": "¿Quién piensa cuando la IA piensa por ti?",
@@ -37,6 +39,7 @@
   {
     "id": "3",
     "nombre": "Ignacio Cabria",
+    "slug": "ignacio-cabria",
     "titulo": "Investigador de las creencias y escritor.",
     "imagen": "../imagenes/0.webp",
     "episodio_titulo": "Criptozoología y cultura",
@@ -53,6 +56,7 @@
   {
     "id": "4",
     "nombre": "Beltrán Rubio González",
+    "slug": "beltran-rubio-gonzalez",
     "titulo": "Educador y divulgador financiero.",
     "imagen": "../imagenes/IMG_1098.webp",
     "episodio_titulo": "Mentalidad financiera y finanzas personales: conceptos clave para empezar",
@@ -67,6 +71,7 @@
   {
     "id": "5",
     "nombre": "Enrique Revuelta García",
+    "slug": "enrique-revuelta-garcia",
     "titulo": "Data Scientist",
     "imagen": "../imagenes/dataenrique.webp",
     "episodio_titulo": "Una experiencia como estudiante e instructor de bootcamp",
@@ -83,6 +88,7 @@
   {
     "id": "6a",
     "nombre": "Javier Pastor Moreno",
+    "slug": "javier-pastor-moreno",
     "titulo": "Director de Formación en Bit2Me.",
     "imagen": "../imagenes/javierbitcoin.webp",
     "episodio_titulo": "Bitcoin, criptomonedas y el futuro del dinero",
@@ -101,6 +107,7 @@
   {
     "id": "7",
     "nombre": "Rebeca García Muñoz",
+    "slug": "rebeca-garcia-munoz",
     "titulo": "Studio Design Lead (UX/UI)",
     "imagen": "../imagenes/IMG_1048.webp",
     "episodio_titulo": "Hablamos sin filtros sobre los bootcamps",
@@ -115,6 +122,7 @@
   {
     "id": "8",
     "nombre": "Daniel González Muñoz, PhD",
+    "slug": "daniel-gonzalez-munoz",
     "titulo": "CEO de Nanostine y divulgador científico.",
     "imagen": "../imagenes/IMG_1089.webp",
     "episodio_titulo": "¿Qué es la nanotecnología y sus aplicaciones reales?",
@@ -130,6 +138,7 @@
   {
     "id": "9",
     "nombre": "Mireia Querol Rovira",
+    "slug": "mireia-querol-rovira",
     "titulo": "Bióloga, divulgadora científica y educadora ambiental.",
     "imagen": "../imagenes/IMG_1326.webp",
     "episodio_titulo": "Leer la naturaleza y hacerse preguntas",
@@ -148,6 +157,7 @@
   {
     "id": "10",
     "nombre": "Alejandro Alonso Montero",
+    "slug": "alejandro-alonso-montero",
     "titulo": "Programador Full Stack",
     "imagen": "../imagenes/1748464688198.webp",
     "episodio_titulo": "Nunca es demasiado tarde para empezar de nuevo: la transición laboral",
@@ -162,6 +172,7 @@
   {
     "id": "11",
     "nombre": "Pierre Monteagudo Consoni",
+    "slug": "pierre-monteagudo-consoni",
     "titulo": "Biógrafo, escritor, investigador y divulgador científico.",
     "imagen": "../imagenes/unnamed.webp",
     "episodio_titulo": "Expedientes Rojas: Secretos de la NASA y la carrera espacial",
@@ -179,6 +190,7 @@
   {
     "id": "12",
     "nombre": "Marc Reklau",
+    "slug": "marc-reklau",
     "titulo": "Autor bestseller internacional y coach en productividad y hábitos.",
     "imagen": "../imagenes/Marc.webp",
     "episodio_titulo": "El hábito que lo cambia todo",
@@ -197,6 +209,7 @@
   {
     "id": "13",
     "nombre": "Juan Merodio",
+    "slug": "juan-merodio",
     "titulo": "Emprendedor, conferenciante y experto en transformación digital.",
     "imagen": "../imagenes/uNi0jEPE.webp",
     "episodio_titulo": "Transformación digital y mentalidad emprendedora",
@@ -216,6 +229,7 @@
   {
     "id": "14",
     "nombre": "Mila Coco",
+    "slug": "mila-coco",
     "titulo": "COPYWRITER EXPERTA EN FUNNELS",
     "imagen": "../imagenes/1760684959320coco.webp",
     "episodio_titulo": "Email Marketing",
@@ -234,6 +248,7 @@
   {
     "id": "15",
     "nombre": "Idriss El Hassani",
+    "slug": "idriss-el-hassani",
     "titulo": "Estudiante de Máster en Psicología General Sanitaria",
     "imagen": "../imagenes/idriss.webp",
     "episodio_titulo": "IA y Psicología: Por qué el Vínculo Terapéutico es Insustituible",
@@ -248,6 +263,7 @@
   {
     "id": "16a",
     "nombre": "Arístides Guimerá Orozco",
+    "slug": "aristides-guimera-orozco",
     "titulo": "Mobile Team Lead y Creador de Contenido",
     "imagen": "../imagenes/aristidevs.webp",
     "episodio_titulo": "Cómo construir una carrera sólida como programador",
@@ -270,6 +286,7 @@
   {
   "id": "17",
   "nombre": "Luis Miguel López Peces",
+  "slug": "luis-miguel-lopez-peces",
   "titulo": "Consultor y arquitecto tecnológico.",
   "imagen": "../imagenes/1741244733638.jpg",
   "episodio_titulo": "Transformación digital, IA y procesos de negocio",
@@ -288,6 +305,7 @@
   {
   "id": "18",
   "nombre": "Paco Álvarez",
+  "slug": "paco-alvarez",
   "titulo": "Investigador, geógrafo e historiador.",
   "imagen": "../imagenes/paco_alvarez.webp",
   "episodio_titulo": "Somos romanos: historia antigua y sociedad actual",
@@ -307,6 +325,7 @@
   {
   "id": "19",
   "nombre": "Álex Ochoa",
+  "slug": "alex-ochoa",
   "titulo": "Psicólogo especializado en Comunicación y UX.",
   "imagen": "../imagenes/alex_ochoa.webp",
   "episodio_titulo": "Comunicación, UX y el arte de la claridad",
@@ -325,6 +344,7 @@
   {
   "id": "20",
   "nombre": "Gabriel Neuman",
+  "slug": "gabriel-neuman",
   "titulo": "Fundador de GNB Labs y Chief Automation Officer externo.",
   "imagen": "../imagenes/neuman.jpg",
   "episodio_titulo": "Sistemas de IA para Escalar Negocios: El Paso de Operador a Orquestador | Gabriel Neuman, Consultor",
@@ -363,6 +383,7 @@
   {
   "id": "21",
   "nombre": "Facundo Guzmán",
+  "slug": "facundo-guzman",
   "titulo": "Copywriter y estratega de comunicación.",
   "imagen": "../imagenes/facundo_guzman.webp",
   "episodio_titulo": "Copywriting estratégico: cómo destacar cuando todo suena igual",

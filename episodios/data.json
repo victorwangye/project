@@ -2,6 +2,9 @@
   "episodios": [
     {
       "numero": 1,
+      "slug": "neurociencia-emprendimiento-digital-nahuai-badiola",
+      "invitado": "Nahuai Badiola",
+      "invitado_slug": "nahuai-badiola",
       "titulo": "De la neurociencia al emprendimiento digital - Nahuai Badiola, Consultor WordPress | Mentes404 #01",
       "descripcion": "En este episodio de Mentes404 conversamos con Nahuai Badiola, desarrollador WordPress, emprendedor digital y exinvestigador en neurociencia. Hablamos sobre WordPress desde Gutenberg a la IA, la sostenibilidad web y el foco para gestionar proyectos, tiempo y estrés.",
       "imagen": "../imagenes/epimg/ep1.webp",
@@ -17,6 +20,9 @@
     },
     {
       "numero": 2,
+      "slug": "ai-red-teaming-deepfakes-hugo-ramallo",
+      "invitado": "Hugo Ramallo",
+      "invitado_slug": "hugo-ramallo-garcia",
       "titulo": "AI red teaming, deepfakes y sesgos invisibles – Hugo Ramallo, Divulgador de IA | Mentes404 #02",
       "descripcion": "Conversamos con Hugo Ramallo, divulgador y formador en inteligencia artificial, sobre los riesgos críticos de la IA: seguridad, deepfakes, sesgos y pensamiento crítico. Explica cómo funciona el AI Red Teaming, cómo detectar si hablas con una IA, el impacto de los sesgos y cómo usar la IA para aprender mejor.",
       "imagen": "../imagenes/epimg/ep2.webp",
@@ -33,6 +39,9 @@
     },
     {
       "numero": 3,
+      "slug": "criptozoologia-cultura-ignacio-cabria",
+      "invitado": "Ignacio Cabria",
+      "invitado_slug": "ignacio-cabria",
       "titulo": "Criptozoología y cultura - Ignacio Cabria, Investigador de las creencias | Mentes404 #03",
       "descripcion": "Ignacio Cabria explora el papel cultural de criaturas legendarias y lo que revelan sobre miedo, misterio y la necesidad humana de lo desconocido.",
       "imagen": "../imagenes/epimg/ep3.webp",
@@ -49,6 +58,9 @@
     },
     {
       "numero": 4,
+      "slug": "finanzas-personales-beltran-rubio",
+      "invitado": "Beltrán Rubio",
+      "invitado_slug": "beltran-rubio-gonzalez",
       "titulo": "Cómo empezar con tus finanzas personales - Beltrán Rubio, divulgador financiero | Mentes404 #04",
       "descripcion": "¿Por qué nos cuesta tanto ahorrar a pesar de saber que es necesario? En este episodio, conversamos con Beltrán Rubio sobre el concepto de mentalidad financiera, un factor que va mucho más allá de los números y que está profundamente ligado a nuestras emociones y sensaciones. Beltrán nos explica cómo las creencias limitantes que arrastramos desde la infancia condicionan nuestras decisiones económicas actuales y por qué desaprender es el primer paso para construir una relación sana con el dinero. A lo largo de la charla, desmitificamos la inversión, quitándole la etiqueta de compleja para presentarla como una habilidad tan accesible como conducir un coche o montar en bicicleta. Lo que aprenderás en este episodio: Definición de Mentalidad Financiera: La combinación de lo que pensamos y cómo sentimos ante situaciones económicas. La trampa del banco: Por qué el asesor de tu sucursal suele actuar más como comercial que como aliado cómo buscar asesoramiento independiente. Hoja de ruta para el ahorro: Los tres pasos esenciales antes de invertir: fondo de emergencia, cancelación de deudas y fondo de seguridad. Inversión consciente: Por qué invertir no es un capricho, sino una necesidad para combatir la inflación y no perder poder adquisitivo. Estrategias contra el consumo: Cómo aplicar el gasto consciente preguntándote si una compra te acerca o te aleja de tus objetivos. Educación y Redes Sociales: Cómo filtrar la información de calidad en plataformas como LinkedIn y evitar el ruido de los mensajes catastrofistas.",
       "imagen": "../imagenes/epimg/ep4.webp",
@@ -65,6 +77,9 @@
     },
     {
       "numero": 5,
+      "slug": "bootcamp-data-science-enrique-revuelta",
+      "invitado": "Enrique Revuelta García",
+      "invitado_slug": "enrique-revuelta-garcia",
       "titulo": "Estudiante e instructor de bootcamp - Enrique Revuelta García, Data Scientist | Mentes404 #05",
       "descripcion": "Historia de reinvención profesional: de podólogo a científico de datos. Enrique comparte su experiencia como estudiante y como instructor de bootcamp.",
       "imagen": "../imagenes/epimg/ep5.webp",
@@ -81,6 +96,9 @@
     },
     {
       "numero": 6,
+      "slug": "bitcoin-futuro-del-dinero-javier-pastor",
+      "invitado": "Javier Pastor Moreno",
+      "invitado_slug": "javier-pastor-moreno",
       "titulo": "Bitcoin, criptomonedas y el futuro del dinero - Javier Pastor Moreno, Bit2Me | Mentes404 #06",
       "descripcion": "Javier Pastor explica el papel de las criptomonedas, Bitcoin como oro digital y las tendencias clave del sector.",
       "imagen": "../imagenes/epimg/ep6.webp",
@@ -97,6 +115,9 @@
     },
     {
       "numero": 7,
+      "slug": "diseno-grafico-ux-ui-bootcamp-rebeca-garcia",
+      "invitado": "Rebeca García Muñoz",
+      "invitado_slug": "rebeca-garcia-munoz",
       "titulo": "De Diseño Gráfico a UX/UI: ¿Vale la pena un Bootcamp? - Rebeca García Muñoz, Studio Design Lead | Mentes404 #07",
       "descripcion": "¿Estás pensando en estudiar un bootcamp de diseño UX/UI pero no sabes si realmente te ayudará a encontrar trabajo? En este episodio, Rebeca comparte su trayectoria completa: desde sus inicios en diseño gráfico y su experiencia tecnológica en Corea del Sur, hasta su decisión de cursar un bootcamp intensivo en Neoland para dar el salto al diseño de producto digital. Analizamos con honestidad los retos de la formación intensiva, las diferencias entre un máster y un bootcamp, y la realidad del mercado laboral actual en España para perfiles junior y senior.",
       "imagen": "../imagenes/epimg/ep7.webp",
@@ -113,6 +134,9 @@
     },
     {
       "numero": 8,
+      "slug": "nanotecnologia-daniel-gonzalez",
+      "invitado": "Daniel González Muñoz",
+      "invitado_slug": "daniel-gonzalez-munoz",
       "titulo": "Nanotecnología - PhD Daniel González Muñoz | Mentes404 #08",
       "descripcion": "Daniel González Muñoz explica qué es la nanotecnología, sus aplicaciones reales, los mitos comunes y consejos para jóvenes científicos.",
       "imagen": "../imagenes/epimg/ep8.webp",
@@ -130,6 +154,9 @@
     },
     {
       "numero": 9,
+      "slug": "leer-la-naturaleza-mireia-querol",
+      "invitado": "Mireia Querol Rovira",
+      "invitado_slug": "mireia-querol-rovira",
       "titulo": "Leer la naturaleza y hacerse preguntas - Mireia Querol Rovira | Mentes404 #09",
       "descripcion": "Exploramos la relación emocional con los animales, la salud de los ecosistemas y la importancia de reconectar con la naturaleza.",
       "imagen": "../imagenes/epimg/ep9.webp",
@@ -146,6 +173,9 @@
     },
     {
       "numero": 10,
+      "slug": "reinventarse-en-tecnologia-alejandro-alonso",
+      "invitado": "Alejandro Alonso Montero",
+      "invitado_slug": "alejandro-alonso-montero",
       "titulo": "Cómo reinventarse en tecnología a los 41: la historia de Alejandro Alonso Montero | Mentes404 #10",
       "descripcion": "Historia real de reinvención profesional: miedos, sacrificios y el camino hacia el primer empleo en tecnología.",
       "imagen": "../imagenes/epimg/ep10.webp",
@@ -162,6 +192,9 @@
     },
     {
       "numero": 11,
+      "slug": "hector-rojas-apolo-11-pierre-monteagudo",
+      "invitado": "Pierre Monteagudo Consoni",
+      "invitado_slug": "pierre-monteagudo-consoni",
       "titulo": "Héctor Rojas: El Científico Venezolano Oculto que Salvó el Apolo 11 | Mentes404 #11",
       "descripcion": "Biografía del científico Héctor Rojas y su contribución al alunizaje del Apolo 11.",
       "imagen": "../imagenes/epimg/ep11.webp",
@@ -177,6 +210,9 @@
     },
     {
       "numero": 12,
+      "slug": "pequenos-habitos-marc-reklau",
+      "invitado": "Marc Reklau",
+      "invitado_slug": "marc-reklau",
       "titulo": "De pequeños hábitos a grandes cambios - Marc Reklau, Autor Best Seller | Mentes404 #12",
       "descripcion": "Una conversación sobre hábitos, mentalidad, constancia y aprendizaje práctico para cambiar la vida.",
       "imagen": "../imagenes/epimg/ep12.webp",
@@ -193,6 +229,9 @@
     },
     {
       "numero": 13,
+      "slug": "marketing-digital-ia-juan-merodio",
+      "invitado": "Juan Merodio",
+      "invitado_slug": "juan-merodio",
       "titulo": "Marketing digital, inteligencia artificial y formación – Juan Merodio, Emprendedor | Mentes404 #13",
       "descripcion": "Juan Merodio analiza el impacto de la IA en el marketing, la creación de contenido, el SEO y el futuro de la formación.",
       "imagen": "../imagenes/epimg/ep13.webp",
@@ -209,6 +248,9 @@
     },
     {
       "numero": 14,
+      "slug": "newsletter-storytelling-mila-coco",
+      "invitado": "Mila Coco",
+      "invitado_slug": "mila-coco",
       "titulo": "La Newsletter que SÍ VENDE: Paciencia, Storytelling – Mila Coco, Copywriter | Mentes404 #14",
       "descripcion": "Estrategias de email marketing basadas en diferenciación, storytelling, confianza y uso estratégico de IA.",
       "imagen": "../imagenes/epimg/ep14.webp",
@@ -223,6 +265,9 @@
     },
     {
       "numero": 15,
+      "slug": "sostenibilidad-web-nahuai-badiola",
+      "invitado": "Nahuai Badiola",
+      "invitado_slug": "nahuai-badiola",
       "titulo": "La web también contamina: sostenibilidad web - Nahuai Badiola, Web Sust. Adv. | Mentes404 #15",
       "descripcion": "Guía práctica para reducir la huella digital: optimización de imágenes, hosting verde, rendimiento web y futuro regulatorio.",
       "imagen": "../imagenes/epimg/ep15.webp",
@@ -239,6 +284,9 @@
     },
     {
       "numero": 16,
+      "slug": "ia-para-aprender-hugo-ramallo",
+      "invitado": "Hugo Ramallo",
+      "invitado_slug": "hugo-ramallo-garcia",
       "titulo": "Cómo usar la IA para aprender más rápido sin perder criterio propio – Hugo Ramallo García, Divulgador de IA | Mentes404 #16",
       "descripcion": "Hugo Ramallo explica cómo usar la inteligencia artificial (ChatGPT, Gemini, etc.) para acelerar y mejorar el aprendizaje: simplificar conceptos complejos, ahorrar tiempo, diseñar un roadmap personalizado mediante prompts y practicar con 'by coding' sin perder la base teórica. También abordamos pensamiento crítico, cómo evitar el aprendizaje superficial y trucos prácticos para aprender idiomas y programar con ayuda de la IA.",
       "imagen": "../imagenes/epimg/ep16.webp",
@@ -255,6 +303,8 @@
     },
     {
       "numero": 17,
+      "slug": "propinas-deporte-estados-unidos-jack-montoya",
+      "invitado": "Jack Montoya",
       "titulo": "Cómo Funciona la Propina, Deporte y Política en EE. UU. - Jack Montoya | Mentes404 #17",
       "descripcion": "En este episodio de Mentes404 exploramos la vida, las costumbres y las particularidades de la sociedad estadounidense junto a Jack Montoya, estudiante de Relaciones Internacionales y Ciencias Políticas. Descubre los temas clave que definen la vida en Estados Unidos: Tipping Culture al Descubierto: La verdad detrás de la propina: el salario, la actitud falsa y cómo esta práctica se extiende a máquinas de autoservicio y servicios sin contacto. El Gigante Deportivo Escolar: Entendemos por qué el fútbol americano y el baloncesto no son solo deportes, sino un negocio y una vía para la educación. Analizamos el trato preferencial y las becas para las estrellas de la High School, desde el wrestling hasta las cheerleaders. Política y Sociedad: Una comparación crítica entre el rígido sistema bipartidista de EEUU y la representación política en España. Además, Jack comparte su análisis de las dinámicas entre EEUU y China, y el impacto global del estilo de liderazgo de Donald Trump. Un episodio que explora la innovación social y económica de Norteamérica. Como cierre, te desafiamos con un Trivial de Cultura Americana para poner a prueba tus conocimientos.",
       "imagen": "../imagenes/epimg/ep17.webp",
@@ -270,6 +320,9 @@
     },
     {
       "numero": 18,
+      "slug": "ia-y-psicologia-idriss-el-hassani",
+      "invitado": "Idriss El Hassani",
+      "invitado_slug": "idriss-el-hassani",
       "titulo": "IA y Psicología: Por qué el Vínculo Terapéutico es Insustituible - Idriss El Hassani | Mentes404 #18",
       "descripcion": "En este episodio crucial, exploramos el impacto profundo y a menudo invisible de la Inteligencia Artificial (IA) en nuestra vida emocional, el autoconocimiento y la psicología. Contamos con la visión experta de Idriss El Hassani, estudiante de Máster en Psicología General Sanitaria, para trazar la línea entre la ayuda tecnológica y la manipulación algorítmica. Temas clave que analizamos: • IA vs. Terapeuta Humano: ¿Es el chatbot capaz de detectar patrones psicológicos más rápido? Analizamos las ventajas del análisis de datos de la IA frente a la insustituible empatía y el vínculo terapéutico humano. • El Espejo Digital: Descubre cómo la IA acelera tu autoconocimiento, pero con el riesgo de definir tu identidad por métricas y no por tu experiencia. • Procrastinación y Emociones: Explicamos por qué procrastinar no es pereza, sino un mecanismo de regulación emocional, y el límite de la IA para resolver las causas profundas. • Riesgos Cognitivos y Éticos: El peligro del Sesgo de Confirmación amplificado por algoritmos y la necesidad urgente de transparencia para proteger la autonomía emocional. • Autoestima y Terapia Digital: ¿Cómo proteger tu valor personal en un entorno obsesionado con las métricas? La diferencia entre un chatbot terapéutico y la comprensión genuina. Este episodio es esencial para cualquiera que use herramientas como ChatGPT, Gemini o cualquier aplicación de Terapia Digital y desee entender las verdaderas implicaciones psicológicas.",
       "imagen": "../imagenes/epimg/ep18.webp",
@@ -286,6 +339,9 @@
     },
     {
       "numero": 19,
+      "slug": "carrera-programador-aristides-guimera",
+      "invitado": "Arístides Guimerá",
+      "invitado_slug": "aristides-guimera-orozco",
       "titulo": "Cómo construir una carrera sólida como programador – Arístides Guimerá, Mobile Tech Lead |  #19",
       "descripcion": "En esta profunda entrevista con Arístides Guimerá Orozco, un referente en desarrollo móvil y creador de contenido, desglosamos su trayectoria, desde sus difíciles inicios en la programación hasta convertirse en Team Lead Mobile y una figura clave en YouTube. Aris comparte su perspectiva honesta sobre la mejor metodología para aprender a programar (centrarse en las bases y practicar sin parar), los errores más comunes en juniors (el tutorial hell y no salir del happy path), y cómo la Inteligencia Artificial (IA) está redefiniendo el puesto junior. Temas clave que cubrimos: ¿Cómo empezar a programar? El balance entre la Universidad, FP, bootcamps y la autodisciplina. Kotlin vs. Java: La apuesta de Aris por Kotlin y el potencial del desarrollo multiplataforma (KMP). Clean Code y Deuda Técnica: La importancia de la arquitectura para la escalabilidad y cómo lidiar con el código legacy. Seniority y Empleo: Consejos para destacar como junior en el mercado actual, la diferencia entre tener años de experiencia y seniority, y el poder del portfolio. Disciplina y Burnout: La clave para el éxito en la programación: la disciplina vence al talento. Networking en España: Por qué es crucial conectar y buscar activamente oportunidades (incluso sin vacantes). Trabajo Remoto vs. Híbrido: La visión de Aris sobre el equilibrio laboral. Si eres un estudiante de programación, un junior buscando tu primer empleo, o un senior buscando mantenerte actualizado en IA y frameworks como Kotlin Multiplatform, esta entrevista es esencial para entender el panorama de la ingeniería de software moderna.",
       "imagen": "../imagenes/epimg/ep19.webp",
@@ -302,6 +358,9 @@
     },
     {
       "numero": 20,
+      "slug": "inteligencia-colectiva-luis-miguel-lopez-peces",
+      "invitado": "Luis Miguel López Peces",
+      "invitado_slug": "luis-miguel-lopez-peces",
       "titulo": "Inteligencia Colectiva El modelo para escalar equipos | Luis Miguel López Peces, Consultor Tech #20",
       "descripcion": "¿Cómo potenciar la Inteligencia Colectiva en equipos de tecnología? 🐝 En este episodio nos acompaña Luis Miguel López Peces, arquitecto tecnológico con más de 20 años de trayectoria, para profundizar en un concepto que va más allá de las metodologías tradicionales: la capacidad de un grupo para funcionar como una colmena, analizando por qué el ego es el patrón más destructivo en el sector tech, cómo la pasión y la humildad nos diferencian de las máquinas en la era de la IA, la metáfora de la colmena, más allá de Scrum, el problema del ego, equipos de estrellas vs. equipos unidos, la inspiración en la naturaleza, la experiencia en las Big 4 y su libro Big 4: Yo estuve ahí, una guía para ayudar a nuevas generaciones a gestionar expectativas y evitar decepciones en el entorno laboral.",
       "imagen": "../imagenes/epimg/ep20.webp",
@@ -318,6 +377,9 @@
     },
     {
       "numero": 21,
+      "slug": "imperio-romano-paco-alvarez",
+      "invitado": "Paco Álvarez",
+      "invitado_slug": "paco-alvarez",
       "titulo": "¿Por qué seguimos viviendo en el Imperio Romano? La Herencia del Derecho y la Cultura | Paco Álvarez #21",
       "descripcion": "¿Alguna vez te has preguntado por qué hablamos español, usamos el alfabeto latino o tenemos juicios con abogados? En este episodio exploramos el legado más grande de la historia: el Imperio Romano. 🏛️ Acompáñanos en un viaje por el tiempo para descubrir que Roma no son solo ruinas y columnas. Analizamos cómo su sistema legal (el Derecho Romano) nos hace más libres hoy en día y por qué figuras como Julio César o Espartaco son muy diferentes a como los pintan en las películas. En este vídeo descubrirás: ❌ Mitos de Hollywood: ¿Existió el saludo romano y el gesto del pulgar en el coliseo? 🛡️ La vida del legionario: ¿Era posible ascender socialmente o terminar como gladiador? 📜 Derecho y Libertad: El verdadero monumento que nos dejaron los romanos. 📉 La caída del Imperio: ¿Realmente se fue Roma o simplemente se transformó en lo que somos hoy? 🏺 Curiosidades: El origen egipcio de la lechuga romana y los barriles de vino galos. Si te apasiona la historia antigua, la arqueología y entender cómo el pasado moldea nuestro presente, ¡este vídeo es para ti!",
       "imagen": "../imagenes/epimg/ep21.webp",
@@ -333,6 +395,9 @@
     },
     {
       "numero": 22,
+      "slug": "psicologia-del-aprendizaje-conductismo-idriss-el-hassani",
+      "invitado": "Idriss El Hassani",
+      "invitado_slug": "idriss-el-hassani",
       "titulo": "Psicología del Aprendizaje (I) Desmontando el Conductismo en la Era Digital | Idriss El Hassani, #22",
       "descripcion": "¿Alguna vez te has preguntado por qué es tan difícil soltar el móvil? En este episodio de Mentes404, Víctor charla con Idris sobre la psicología del aprendizaje aplicada a nuestra vida digital. Analizamos cómo el formato de vídeo corto (TikTok, Reels, Shorts) hackea nuestros mecanismos de atención y por qué nuestro cerebro prefiere la gratificación instantánea al esfuerzo de leer un libro. Exploramos conceptos fundamentales como: - El sistema dopaminérgico y la búsqueda constante de placer. - La diferencia entre procesamiento superficial y profundo. - El condicionamiento clásico de Pávlov aplicado a las notificaciones del móvil. - Por qué nos duele tanto perder una racha en Duolingo (aversión a la pérdida). - Aprende por qué el cerebro no borra aprendizajes, sino que los sustituye, y qué técnicas puedes usar para recuperar tu capacidad de concentración. Sobre el invitado: Soy Idriss El Hassani, un estudiante de Máster en Psicologia General Sanitaria apasionado por una sola cosa: ayudar a las personas y contribuir a su bienestar emocional. Espero que este episodio os guste, si queréis más contenido sobre psicologia y salud mental, podéis seguir mi cuenta https://www.instagram.com/diariodeunpsicologo_/",
       "imagen": "../imagenes/epimg/ep22.webp",
@@ -348,6 +413,9 @@
     },
     {
       "numero": 23,
+      "slug": "metodo-de-estudio-idriss-el-hassani",
+      "invitado": "Idriss El Hassani",
+      "invitado_slug": "idriss-el-hassani",
       "titulo": "Psicología del Aprendizaje (II): Como optimizar tu método de estudio | Idriss El Hassani, Psicólogo #23",
       "descripcion": "¿Sientes que estudias mucho pero no retienes nada? En esta segunda parte de nuestra charla con el psicólogo Idriss El Hassani, profundizamos en la neuropsicología del aprendizaje para descubrir qué métodos de estudio funcionan realmente y cómo podemos entrenar nuestro cerebro para ser más eficientes. Hablamos sobre fenómenos actuales como los vídeos de Study with me, la ciencia detrás de la música para concentrarse y desglosamos técnicas de productividad famosas como el Método Pomodoro, el Método Feynman y el Palacio de la Memoria (Loci). 🎁 REGALO ESPECIAL: Hemos preparado un manual en PDF que resume todas las técnicas y conceptos de estos dos episodios. Puedes descargarlo aquí: [mentes404.studio/descargar-guia] En este episodio aprenderás: - Por qué lento es el camino más rápido para alcanzar tus objetivos. - El efecto de la facilitación social y por qué nos ayuda ver a otros estudiar. - ¿Funcionan las ondas alfa y la música para el modo foco? - Cómo aplicar el Método Pomodoro y el Time Blocking Cognitivo sin morir en el intento. - El truco del Palacio de la Memoria para recordar datos de forma espacial. - El mito del multitasking y la importancia del sueño en la consolidación de recuerdos.",
       "imagen": "../imagenes/epimg/ep23.webp",
@@ -363,6 +431,9 @@
     },
     {
       "numero": 24,
+      "slug": "ux-writing-lenguaje-claro-alex-ochoa",
+      "invitado": "Álex Ochoa",
+      "invitado_slug": "alex-ochoa",
       "titulo": "Cómo generar confianza en tu web: El poder del UX Writing y el lenguaje claro | Álex Ochoa, Psicólogo especializado en comunicación y UX #24",
       "descripcion": "¿Cómo influyen las palabras en la confianza que sienten tus usuarios? En este episodio conversamos con Álex Ochoa sobre el impacto del lenguaje claro en los productos digitales y cómo una buena estrategia de contenido construye la credibilidad de tu marca. Exploramos la diferencia entre Copywriting y UX Writing, y por qué guiar al usuario es clave para reducir la frustración. En este episodio aprenderás: - Qué es el UX Writing y su diferencia con el Copywriting. - Principios de lenguaje claro y ergonomía cognitiva. - Cómo la voz y el tono definen la personalidad de tu marca. - Errores comunes que generan desconfianza como los patrones oscuros. - Consejos prácticos para pulir tu estilo de escritura en productos digitales. Libro recomendado: Writing is Designing: Words and the User Experience.",
       "imagen": "../imagenes/epimg/ep24.webp",
@@ -378,6 +449,9 @@
     },
     {
       "numero": 25,
+      "slug": "sistemas-ia-negocios-gabriel-neuman",
+      "invitado": "Gabriel Neuman",
+      "invitado_slug": "gabriel-neuman",
       "titulo": "Sistemas de IA para Escalar Negocios: El Paso de Operador a Orquestador | Gabriel Neuman, Consultor | Mentes404 #26",
       "descripcion": "¿Cómo pasar de apagar fuegos a orquestar el crecimiento de tu empresa? 🚀 En este episodio de Mentes404, conversamos con Gabriel Neuman, consultor experto en NoCode, automatización e inteligencia artificial, sobre la verdadera arquitectura detrás de un negocio escalable. Muchos emprendedores utilizan la IA como una herramienta aislada, pero Gabriel nos enseña a verla como parte de un sistema integral. Descubre por qué el futuro del trabajo no es \"hacer más\", sino diseñar procesos que permitan a los dueños de negocio pasar del rol de operador al de orquestador. Lo que aprenderás en este episodio: Estrategia de IA para negocios: cómo integrar la inteligencia artificial en tu flujo de trabajo real. Zapier vs Make vs n8n: el criterio profesional para elegir tu infraestructura de automatización. Mentalidad de sistemas: el paso a paso para auditar tus procesos y encontrar el ROI de cada automatización. Consultoría NoCode: por qué no necesitas ser programador para construir una empresa tecnológica y eficiente. Si quieres dejar de ser el cuello de botella de tu propio proyecto y empezar a escalar con inteligencia, esta charla con Gabriel Neuman es la hoja de ruta que necesitas.",
       "imagen": "../imagenes/epimg/ep25.png",
@@ -394,6 +468,9 @@
     },
     {
       "numero": 26,
+      "slug": "copywriting-facundo-guzman",
+      "invitado": "Facundo Guzmán",
+      "invitado_slug": "facundo-guzman",
       "titulo": "¿Por qué nadie hace clic en tu contenido? Reviértelo con copywriting | Facundo Guzmán, Copywriter",
       "descripcion": "¿Sientes que trabajas horas en un video o artículo y, al publicarlo, nadie entra? El problema no es tu contenido, es tu 'puerta de entrada'. En esta masterclass, el copywriter Facundo Guzmán nos revela por qué la mayoría de los creadores están 'ahuyentando' a su audiencia con titulares genéricos y cómo puedes usar la psicología del copywriting para captar la atención de inmediato. En este episodio aprenderás: La importancia del titular: Por qué deberías dedicarle casi el mismo tiempo que al resto del contenido. Investigación vs. Creatividad: El secreto del 80% de éxito en un título no es ser 'creativo', sino conocer los miedos y deseos de tu audiencia. Abrir y cerrar heridas: Cómo usar la miniatura para plantear un problema incómodo y el título para prometer la solución. Evitar el clickbait vacío: Cómo hacer promesas potentes que sí puedas cumplir dentro del video para no perder la confianza de tu público. Sobre el invitado: Facundo Guzmán tiene un doctorado y lleva años dirigiendo equipos. Hoy aplica ese enfoque al copywriting: investiga, cuestiona y convierte ideas complejas en mensajes claros que destacan y venden. Porque cuando todo suena igual, el problema no es el producto o el servicio: es cómo se comunica. Si quieres profundizar en lo trabajado en el episodio y dejar de escribir titulares que pasan desapercibidos, puedes descargar su guía gratuita: “5 maneras de redactar titulares para que capten la atención desde el primer instante”.",
       "imagen": "../imagenes/epimg/ep26.png",
@@ -409,6 +486,8 @@
     },
     {
       "numero": 27,
+      "slug": "estudiante-a-team-lead-arturo-morcillo",
+      "invitado": "Arturo Morcillo",
       "titulo": "De Estudiante a Team Lead Trayectoria en Ingeniería Informática | Arturo Morcillo, Team Lead #27",
       "descripcion": "En este episodio de Mentes404, conversamos con Arturo sobre su camino en el mundo de la tecnología. Desde por qué decidió estudiar Ingeniería Informática y los retos del primer año, hasta su experiencia real en prácticas durante el COVID y su evolución profesional hasta convertirse en Team Lead. Arturo nos comparte consejos clave sobre la realidad de estudiar informática (no todo es hacer 'jueguitos'), cómo afrontar el síndrome del impostor en el sector IT, la importancia del Producto Mínimo Viable (MVP) frente al perfeccionismo, por qué aprender C te facilitará el camino con otros lenguajes como Python o Ruby, y consejos honestos para encontrar tu primer empleo como Junior y manejar la presión laboral. Si estás estudiando, buscando tu primer empleo en tecnología o quieres saber qué habilidades (soft skills) son realmente útiles en el día a día de un desarrollador, este video es para ti.",
       "imagen": "../imagenes/epimg/ep27.webp",
@@ -425,6 +504,8 @@
     },
     {
       "numero": 28,
+      "slug": "ia-inclusiva-accesibilidad-lorena-contreras",
+      "invitado": "Lorena Contreras",
       "titulo": "¿Es la IA inclusiva? La verdad sobre la accesibilidad digital | Lorena Contreras, Co-Founder CEO Globallys #28",
       "descripcion": "¿Es la Inteligencia Artificial realmente el motor de inclusión que nos prometieron? En este episodio de Mentes404, converso con Lorena Contreras, Fundadora y CEO de Globallys, sobre la cruda realidad de la accesibilidad digital en Latinoamérica. Exploramos por qué los grandes modelos de IA aún nacen con sesgos que excluyen a millones y qué deben hacer las empresas para que la tecnología sea, de verdad, para todos. Lo que aprenderás en este video: El impacto de omitir la accesibilidad en el mercado (¡hasta un 36% de la población queda fuera!); El 'doble discurso' de la ciberseguridad en la banca y las personas con discapacidad; Cómo entrenar algoritmos para que 'vean' y describan el mundo correctamente; El futuro de la educación online y el diseño centrado en el usuario real.",
       "imagen": "../imagenes/epimg/ep28.webp",
@@ -441,6 +522,8 @@
     },
     {
       "numero": 29,
+      "slug": "judo-grappling-anas-melkaoui",
+      "invitado": "Anas Melkaoui",
       "titulo": "De cinturón negro a principiante: El gran cambio - Anas Melkaoui, Judoka cinturón negro | Mentes404 #29",
       "descripcion": "¿Qué pasa cuando un Cinturón Negro de Judo decide empezar de cero en Grappling? En este episodio de Mentes404, conversamos con Anas Melkaoui, judoka de élite, sobre su fascinante carrera y el reto mental de colgar el kimono para dominar el No-Gi. Anas nos comparte su experiencia entrenando en potencias mundiales como Francia, España, Italia y Corea del Sur, desglosando las diferencias técnicas y de mentalidad entre los sistemas europeos y asiáticos. Si alguna vez te has preguntado cómo adaptar tus proyecciones de judo a la lucha o al Jiu-Jitsu Brasileño (BJJ), este video es para ti. En esta entrevista exploramos: La transición técnica: Cómo adaptar derribos como el Morote Seoi Nage y el Ko-uchi Gari al Grappling No-Gi. Mentalidad de competición: Los nervios, la disciplina y la humildad necesaria para competir en niveles altos. Judo vs. Lucha: ¿Es realmente fácil derribar a un judoka atacando a las piernas? Lecciones de vida: Lo que el tatami enseña sobre la derrota y el respeto. Análisis por países: El nivel del judo en Francia vs. España y la intensidad del entrenamiento en Corea. No te pierdas la sección final donde Anas nos muestra técnicas instruccionales paso a paso de sus derribos más efectivos. ",
       "imagen": "../imagenes/epimg/ep29.webp",
@@ -457,6 +540,8 @@
     },
     {
       "numero": 30,
+      "slug": "autoayuda-pensamiento-positivo-jaume-guinot",
+      "invitado": "Jaume Guinot",
       "titulo": "¿Por qué la autoayuda no funciona? La trampa del pensamiento positivo, Jaume Guinot, Psicólogo Clínico",
       "descripcion": "¿Alguna vez has sentido que la autoayuda y el pensamiento positivo obligatorio no resuelven tus problemas reales? En este episodio de Mentes404, conversamos con un psicólogo clínico para analizar los mitos, las contradicciones y el negocio detrás de la industria del desarrollo personal y la mentalidad de abundancia. Desglosamos desde un enfoque científico y crítico por qué las fórmulas mágicas de éxito y la positividad tóxica pueden generar más frustración que bienestar, y qué alternativas existen basadas en la psicología real. Sobre el invitado: Nacido en Barcelona en mayo de 1974. La mayoría de mi vida la pasé en Cerdanyola del Vallès, donde empecé mi vida profesional con Psicología Cerdanyola para desplazarme al 2010 en Granollers donde se inicia el proyecto actual de Psicología Granollers . Siempre he estado colaborando en entidades sociales. En este momento miembro del Rotary Club de Granollers. ",
       "imagen": "../imagenes/epimg/ep30.webp",
@@ -471,6 +556,8 @@
     },
     {
       "numero": 31,
+      "slug": "robotica-ia-drones-daniel-olayo",
+      "invitado": "Daniel Olayo",
       "titulo": "Robótica, Inteligencia Artificial y Drones Militares | Daniel Olayo, Drone Flight Engineer -  #31",
       "descripcion": "¿Cómo funciona realmente la inteligencia artificial en el ámbito militar y hasta qué punto los drones y robots autónomos están cambiando la guerra moderna? En este episodio de Mentes404, conversamos con Daniel Olayo, Ingeniero de Vuelo de Drones (Drone Flight Engineer), sobre el impacto real de la robótica, la IA en defensa, la guerra de drones en Ucrania, los dilemas éticos de la toma de decisiones autónoma y qué estudiar para dedicarse a este sector. 📌 En este episodio aprenderás: IA vs. Robótica real: Por qué un robot no es inteligente como un humano y cómo se aplican los algoritmos a la resolución de problemas. Robots industriales y colaborativos: Costes, precisión, seguridad y por qué son tan caros. Drones militares e Inteligencia Artificial: Detección de objetivos por visión por computador, drones kamikaze y sistemas de enjambre (líder-seguidor vs. redes autónomas). Defensa y automatización: Fusión sensorial en cazas como el F-35, el sistema Aegis en fragatas y el mecanismo de la Mano Muerta nuclear. El cambio de doctrina militar (Guerra de Ucrania): La revolución de los drones baratos (FPV, Shahed) frente al armamento tradicional millonario. Filosofía y futuro de la IA: ¿Tienen los robots libre albedrío? Límites éticos, leyes de la robótica y la toma de decisiones en combate. Futuro laboral y formación: Cómo afectará la IA al empleo de los perfiles junior y qué estudiar para trabajar en robótica e ingeniería de drones. ",
       "imagen": "../imagenes/epimg/ep31.webp",
@@ -485,6 +572,8 @@
     },
     {
       "numero": 32,
+      "slug": "luta-libre-adcc-bernardo-passos",
+      "invitado": "Bernardo Passos",
       "titulo": "De la Favela al ADCC Luta Libre y Disciplina Extrema | Bernardo Passos, Cinturón Negro - #32",
       "descripcion": "En este episodio (#32) nos acompaña Bernardo Passos, cinturón negro de Luta Libre y BJJ, para compartir una historia inspiradora de superación, mentalidad y pasión por los deportes de contacto. Desde sus inicios en las favelas de Río de Janeiro (Ilha do Governador), compitiendo sin recursos y trabajando turnos nocturnos como seguridad, hasta convertirse en un referente del grappling en Europa y entrenar con atletas de élite mundial como Kaynan Duarte y Ciryl Gane. Hablamos a fondo sobre: El origen de la Luta Libre brasileña y sus diferencias históricas con el Jiu-Jitsu (BJJ). El arte de las Leg Locks y Heel Hooks: claves técnicas, defensa y cómo evitar lesiones graves. Experiencias con la élite: entrenar y preparar a campeones como Kaynan Duarte y su paso por MMA Factory con Ciryl Gane. Mentalidad sin ego en el tatami: por qué tapear a tiempo y aprender de todos te hace mejor atleta. El sueño del ADCC World: la disciplina extrema, la filosofía del esfuerzo y la perseverancia inspirada en el camino ninja. Sobre el invitado: Bernardo Passos Bené es un luchador brasileño especializado en grappling, Luta Livre y Jiu-Jitsu brasileño, especialmente conocido por su dominio de las llaves de pierna y heel hooks. Es cinturón negro tanto de Luta Livre como de BJJ. Nació y creció en Ilha do Governador, Río de Janeiro, y comenzó a entrenar Luta Livre en 2015. Posteriormente incorporó el Jiu-Jitsu a su formación.",
       "imagen": "../imagenes/epimg/ep32.webp",
@@ -499,6 +588,8 @@
     },
     {
       "numero": 33,
+      "slug": "vivir-de-las-redes-juan-velayos",
+      "invitado": "Juan Velayos",
       "titulo": "Dejar la oficina para vivir de las redes - Juan Velayos, Creador de @comilonestv | Mentes404 #33",
       "descripcion": "¿Se puede dejar la oficina para vivir creando contenido? En Mentes404 #33 hablamos con Juan Velayos, creador de @comilonestv y de Los Chicos del Plan, sobre cómo pasó de estudiar inteligencia de negocios y trabajar de camarero, repartidor y en oficina, a vivir de grabar restaurantes y planes. Juan lo cuenta sin filtro: Su primer vídeo: una receta de alitas en casa, mal grabada, que pilló unas 500 visitas. Cómo publicó 50-60 vídeos sin resultados hasta que uno pasó de 200.000 a 700.000 visitas en una noche. El error que más le quemó: publicar 7 vídeos a la semana sin editor hasta quemarse. Qué métricas mira de verdad (visitas y engagement) y qué es humo (música, descripción, hashtags). Su consejo inspirado en MrBeast: publica 100 vídeos antes de decidir si un nicho funciona. Cómo elige restaurantes, por qué nunca contacta él a los restaurantes y cuándo rechaza una colaboración pagada. La historia del bar de su barrio que se petó (100 personas al día) tras un vídeo de 1M de visitas y tuvo que archivar. Cuántas horas trabaja de verdad: 6-8h de móvil al día + grabación, unas 50h a la semana. La otra cara: sigue viviendo con su madre porque aún no puede permitirse una vivienda. Si quieres crear contenido de comida, crecer en Instagram o entender qué hay detrás de ser creador a tiempo completo, este episodio es para ti.",
       "imagen": "../imagenes/epimg/ep33.webp",
@@ -515,6 +606,8 @@
     },
     {
       "numero": 34,
+      "slug": "crazy-team-adcc-tito-beltran",
+      "invitado": "Tito Beltrán",
       "titulo": "Desde 1997 en el tatami de Gracie a Crazy Team y el futuro del ADCC España - Tito Beltrán, fundador de Crazy Team y campeón IBJJF | Mentes404 #34",
       "descripcion": "En 1997, Robin Gracie llegó a Valencia y se instaló en el gimnasio donde entrenaba Tito Beltrán. Casi 30 años después, Tito es cinturón negro 5º grado, campeón del mundo, fundador de Crazy Team y uno de los nombres detrás de ADCC España. En este episodio repasamos su historia: sus inicios con Robin Gracie, su etapa en Barcelona, la separación de la escuela Gracie y cómo nació el nombre de Crazy Team, un equipo que hoy suma unas 30 filiales. También hablamos de: 🥋 Por qué deja la competición activa después de toda una vida compitiendo. 🥋 Su paso por las MMA y lo que le enseñó perder una lucha que iba ganando. 🥋 Por qué el paso de azul a morado es donde más gente se frustra, y cómo gestionar los nervios al competir. 🥋 Los criterios de graduación para Tito Beltrán y consejos. 🥋 El proyecto ADCC España: premios en metálico, ranking y el sueño de crear una selección española de grappling. Un episodio para cualquiera que entrene, compita o quiera entender cómo se construyó el jiu-jitsu en España desde cero.",
       "imagen": "../imagenes/epimg/ep34.webp",
@@ -531,6 +624,8 @@
     },
     {
   "numero": 35,
+      "slug": "verdad-sobre-tdah-jaume-guinot",
+      "invitado": "Jaume Guinot",
   "titulo": "La verdad sobre el TDAH: Mitos, sobrediagnóstico y medicación - Jaume Guinot, Psicólogo General | Mentes404 #35",
   "descripcion": "¿Es realmente TDAH o estamos viviendo una ola de sobrediagnósticos impulsada por redes sociales? En este episodio de Mentes404 nos acompaña Jaume Guinot, psicólogo general sanitario, para desmentir los mayores mitos sobre el Trastorno por Déficit de Atención e Hiperactividad, los riesgos de los autodiagnósticos de internet y la realidad sobre la medicación y el tratamiento. Una conversación clara y sin filtros sobre salud mental infantil y adulta, criterios clínicos reales y qué hacer cuando surgen dudas.",
   "imagen": "../imagenes/epimg/ep35.webp",
