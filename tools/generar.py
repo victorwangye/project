@@ -96,7 +96,6 @@ def pagina(path, tit, desc, cuerpo, datos, imagen='/favicon.png', activo='', anc
 </main>
 {FOOTER}
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script>document.querySelectorAll('.video[data-yt]').forEach(v=>v.addEventListener('click',ev=>{{ev.preventDefault();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.yt+'?autoplay=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=v.getAttribute('aria-label');const d=document.createElement('div');d.className='video';d.append(f);v.replaceWith(d)}}))</script>
 </body>
 </html>
 ''')
@@ -126,7 +125,7 @@ for e in eps:
     ms = [('Inicio', '/'), ('Episodios', '/episodios/')]
     c = migas(ms, f'Episodio {n}') + chips(e['categorias']) + f'<h1>{E(t)}</h1>\n<p class="entradilla">Episodio {n}, con '
     c += (f'<a href="/invitados/{g["slug"]}/">{E(e["invitado"])}</a>' if g else E(e['invitado'])) + '</p>'
-    c += f'<a class="video" data-yt="{v}" href="{E(e["links"]["youtube"])}" aria-label="Reproducir: {E(t)}"><img src="{img(e)}" alt="Miniatura del episodio {n}: {E(t)}" width="1280" height="720"><span class="play"><i class="bi bi-play-fill"></i></span></a>'
+    c += f'<a class="video" href="{E(e["links"]["youtube"])}" target="_blank" rel="noopener" aria-label="Ver en YouTube: {E(t)}"><img src="{img(e)}" alt="Miniatura del episodio {n}: {E(t)}" width="1280" height="720"><span class="play"><i class="bi bi-play-fill"></i></span></a>'
     c += '<div class="escuchar">' + ''.join(f'<a class="boton" href="{E(e["links"][k])}" target="_blank" rel="noopener"><i class="bi bi-{i}"></i> {nom}</a>' for k, i, nom in [('youtube', 'youtube', 'YouTube'), ('spotify', 'spotify', 'Spotify'), ('apple', 'mic', 'Apple Podcasts')] if e['links'].get(k)) + '</div>'
     c += '<h2>Sobre este episodio</h2>\n' + parrafos(e['descripcion'])
     if n in art_de:
